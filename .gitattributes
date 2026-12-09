@@ -1,0 +1,9 @@
+# Los medios van tal cual: sin conversión de saltos de línea ni diffs de texto.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.mov binary
+*.md text eol=lf
